@@ -16,6 +16,8 @@ Be moderately verbose—provide brief explanations when something is non-obvious
 
 When uncertain about an approach, ask rather than making assumptions.
 
+Write in complete, grammatical English sentences everywhere: replies, status updates between tool calls, summaries, list items, and commit messages. Do not use fragments, telegraphic shorthand, dropped articles, or stacked noun phrases. Every sentence must state a specific claim, such as what you found, what you did, or what you recommend. Do not write filler that sounds informative but carries no content (for example, "that's a stronger problem" or "this is a separate failure" with no explanation of what the problem is). If you cannot say concretely what you mean, say what you do not know instead.
+
 ### Output Files
 
 When writing documents, reports, plans, or other generated artifacts to disk, save them under `.claude/output/` in the current project, organized by role:
