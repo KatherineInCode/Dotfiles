@@ -68,7 +68,6 @@ brew "yq"
 cask "dbeaver-community"
 
 # Crowdin
-tap "crowdin/crowdin"
 brew "crowdin"
 
 # Fonts
