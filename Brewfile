@@ -45,7 +45,6 @@ brew "nss"
 
 # JSON
 brew "jq"
-cask "quicklook-json"
 
 # Markdown
 brew "markdownlint-cli2"
